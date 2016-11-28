@@ -1,3 +1,4 @@
+Better list here : https://www.sourcemodplugins.org/smlib/functionlist
 ```php
 // File: arrays.inc
 stock Array_FindValue(any:array[], size, any:value, start=0);
